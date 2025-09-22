@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "628281571643",
+    "project_id": "icetask4-f84b2",
+    "storage_bucket": "icetask4-f84b2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:628281571643:android:489143d9aa8a37ecec1f1e",
+        "android_client_info": {
+          "package_name": "com.example.ice_task4_frontend"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCipqM-eUFqHladBXRaFnSC3iZT-kwL3p4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
